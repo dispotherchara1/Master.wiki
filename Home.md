@@ -6,7 +6,7 @@
 <li>-Who-　 　誰が</li>
 <li>-When-　　いつ</li>
 <li>-Where-　 どこで</li>
-<li>-What-  　何を</li>
+<li>-What-   　何を</li>
 <li>-Why-　 　何故</li>
 <li>-How-　　 どのように</li></ul>
 <!-- Who（だれが）When（いつ）、Where（どこで）、What（なにを）、Why（なぜ）、How（どのように） -->
